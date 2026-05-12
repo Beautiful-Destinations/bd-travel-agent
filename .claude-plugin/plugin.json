@@ -1,0 +1,16 @@
+{
+  "name": "bd-travel-agent",
+  "version": "2.0.0",
+  "description": "Full-service production travel planning for Beautiful Destinations. Multi-city routing, gear logistics, visa/drone regulations, seasonal intelligence, accommodation, ground transport, per diem, carbon offsets, filming permits, and multi-trip optimization.",
+  "author": {
+    "name": "Beautiful Destinations"
+  },
+  "keywords": [
+    "travel",
+    "production",
+    "routing",
+    "logistics",
+    "visa",
+    "budget"
+  ]
+}
